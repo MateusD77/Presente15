@@ -1,0 +1,37 @@
+body {
+  background-color: #cce3ff;
+  font-family: "Segoe UI", cursive, sans-serif;
+  padding: 40px;
+  text-align: center;
+  color: #1e2b50;
+}
+
+h1 {
+  font-size: 36px;
+  color: #1e2b50;
+}
+
+.dica {
+  background-color: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 600px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-size: 18px;
+}
+
+.retornar {
+  margin-top: 30px;
+  display: inline-block;
+  background-color: #1e2b50;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.retornar:hover {
+  background-color: #1e2b50;
+}
